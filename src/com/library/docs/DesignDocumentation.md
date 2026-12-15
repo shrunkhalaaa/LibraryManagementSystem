@@ -55,3 +55,30 @@ Java's built-in java.util.logging records important application events.
 Entity → Repository → Service → User Interface
 
 Repositories manage in-memory collections, while services implement application logic.
+
+
+# Library Management System
+
+## Project Overview
+A console-based Library Management System developed using Java and Object-Oriented Programming.
+
+## Features
+- Book management
+- Patron management
+- Borrowing and returning books
+- Borrowing history
+- Inventory management
+- Book reservations
+- Book recommendations
+- Notification system
+
+## Technologies
+- Java
+- Object-Oriented Programming
+- Collections Framework
+- IntelliJ IDEA
+
+## Design Patterns
+- Observer Pattern
+- Factory Pattern
+- Strategy Pattern
